@@ -1,6 +1,6 @@
 This site mostly focuses on documentation for the developers of the framework, the documentation aimed at users is maintained in the main repository in Asciidoc format (https://github.com/eclipse-viatra/org.eclipse.viatra/tree/master/documentation/org.eclipse.viatra.documentation.help/src/main/asciidoc) and regularly pushed to https://eclipse.dev/viatra/documentation/
 
-= A History of VIATRA
+# A History of VIATRA
 
 [[/images/Viatra-history.png]]
 

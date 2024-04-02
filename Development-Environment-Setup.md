@@ -4,14 +4,14 @@
 
 The manual process of setting up a development environment (described below) can be automated with Oomph.
 
-* Download and run [https://wiki.eclipse.org/Eclipse_Installer](Eclipse Installer)
+* Download and run [Eclipse Installer](https://wiki.eclipse.org/Eclipse_Installer)
 * Use the advanced mode
 * Product:
   * Product: Eclipse Platform (Committers and Modeling also works)
   * Product Version: Latest
 * Projects:
   * Catalog: Eclipse Projects
-  * Check the selected projects (see [[#Project-selection]])
+  * Check the selected projects (see [Project Selection](#Project-selection))
 * Variables:
   * Check show all variables
   * Copyright owner (VIATRA): enter your employer or those who should be mentioned as copyright holders in new file comments (e.g. your employer). You don't have to add your name, as that is already inserted from the ${user} variable by Eclipse.
@@ -68,7 +68,7 @@ If you want to develop the ''org.eclipse.viatra.integration.*'' projects, instal
   * UML2 Extender SDK
   * GEF Zest SDK (version 5.0+)
 
-Alternatively you can just close the integration projects (as they are non-essential).
+Alternatively, you can close the integration projects (as they are non-essential).
 
 ### Clone source projects from Git
 
@@ -76,7 +76,7 @@ The project is available from this repository. To clone it, you can select eithe
 
 After obtaining a local git repository on your hard disk, import the Eclipse plug-in projects in the repository into your Eclipse workspace.
 
-For details, see the [http://wiki.eclipse.org/EGit/User_Guide Eclipse](EGit help) and the [http://www.vogella.com/articles/EGit/article.html](Git tutorial from Lars Vogel). 
+For details, see the [EGit Help](http://wiki.eclipse.org/EGit/User_Guide Eclipse) and the [Git tutorial from vogella.com](http://www.vogella.com/articles/EGit/article.html). 
 
 Important: Do not forget to set up your name and email address in your local Git repository - Git identifies your commits using your email address. 
 
@@ -87,13 +87,13 @@ Code style: slightly modified built-in Eclipse style
 * line width: 120 characters both for code and comments 
 * using spaces for indentation
 
-Downloadable style available from [https://github.com/eclipse-viatra/org.eclipse.viatra/raw/master/releng/org.eclipse.viatra.setup/viatra-jdt-template.xml](this repository)
+Downloadable style available from [this repository](https://github.com/eclipse-viatra/org.eclipse.viatra/raw/master/releng/org.eclipse.viatra.setup/viatra-jdt-template.xml)
 
 Comment templates:
 * Copyright header for each Java file
 * Leaving override annotations out
 
-Downloadable template available from [https://github.com/eclipse-viatra/org.eclipse.viatra/raw/master/releng/org.eclipse.viatra.setup/viatra-jdt-preferences.xml](this repository)
+Downloadable template available from [this repository](https://github.com/eclipse-viatra/org.eclipse.viatra/raw/master/releng/org.eclipse.viatra.setup/viatra-jdt-preferences.xml)
 
 === Bootstrapping metamodel and grammar code generation ===
 

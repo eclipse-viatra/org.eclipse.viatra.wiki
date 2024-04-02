@@ -26,16 +26,13 @@ the build process; it only makes the core plug-ins available for the
 second pass as Eclipse plug-ins. The second phase gets this site as a
 Maven property *core.repository.url*.
 
-\<source lang="bash"\>
-
-1.  First pass
-
+```
+# First pass
 mvn clean install -f releng/org.eclipse.viatra.parent.core/pom.xml
 
-1.  Second pass
-
+# Second pass
 mvn clean install -f releng/org.eclipse.viatra.parent.all/pom.xml
-\</source\>
+```
 
 ## Project structure
 

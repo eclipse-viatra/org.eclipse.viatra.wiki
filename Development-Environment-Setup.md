@@ -76,7 +76,7 @@ The project is available from this repository. To clone it, you can select eithe
 
 After obtaining a local git repository on your hard disk, import the Eclipse plug-in projects in the repository into your Eclipse workspace.
 
-For details, see the [EGit Help](http://wiki.eclipse.org/EGit/User_Guide Eclipse) and the [Git tutorial from vogella.com](http://www.vogella.com/articles/EGit/article.html). 
+For details, see the [EGit Help](http://wiki.eclipse.org/EGit/User_Guide) and the [Git tutorial from vogella.com](http://www.vogella.com/articles/EGit/article.html). 
 
 Important: Do not forget to set up your name and email address in your local Git repository - Git identifies your commits using your email address. 
 
